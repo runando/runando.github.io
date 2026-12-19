@@ -85,6 +85,5 @@ Que la IA se vuelva ciudadana de primera en el stack enterprise es una buena not
 
 Buena noticia, en fin, para los que llevamos años en esto.
 
-Si tus sistemas núcleo siguen en Java y le estás dando vueltas a cómo meter IA dentro —o si prefieres tenerla por fuera como un servicio aparte—, me encuentras en [X](https://x.com/runando). Es justo el tipo de conversación que me interesa.
-
+Me puedes encuentrar en [X](https://x.com/runando).
 ---
