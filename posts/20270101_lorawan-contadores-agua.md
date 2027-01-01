@@ -51,7 +51,7 @@ Para una administración que gestiona el ciclo del agua, esto no es una mejora c
 Porque ninguna tecnología es la respuesta a todo, y decir cuándo no usarla es lo que separa a quien ha hecho proyectos de quien ha leído folletos.
 
 1. **Si necesitas mucho ancho de banda o tiempo real estricto, LoRaWAN no es lo tuyo.** Está pensado para mensajes pequeños y espaciados. Para telemetría intensiva, mira otra cosa.
-2. **En un casco urbano muy denso con buena cobertura celular**, una tecnología como NB-IoT (sobre la red móvil) puede competir o ganar, porque no tienes que desplegar ni mantener gateways propios. LoRaWAN brilla cuando el territorio es tuyo y disperso; en la ciudad la cuenta cambia.
+2. **En un casco urbano muy denso con buena cobertura celular**, una tecnología como NB-IoT (sobre la red móvil) puede competir o ganar, porque no tienes que desplegar ni mantener gateways propios. LoRaWAN brilla cuando el territorio es tuyo y disperso; en la ciudad la cuenta cambia aunque no es NO rotundo, y podria ser recomendable si no depender de una red móvil.
 3. **Si el proyecto te ata a un ecosistema cerrado** —contadores, red y plataforma del mismo fabricante, sin estándares abiertos de por medio—, el ahorro de hoy es la cárcel de mañana. Exige LoRaWAN estándar y la posibilidad de cambiar de *network server* o de plataforma sin tirar los contadores.
 
 Ese tercer punto es el que más defiendo. La radio es lo fácil. Lo difícil, y lo que de verdad protege a una administración, es la arquitectura: que los datos sean tuyos y que cada capa se pueda sustituir.
