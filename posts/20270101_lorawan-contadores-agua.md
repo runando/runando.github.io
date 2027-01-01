@@ -1,5 +1,5 @@
 ---
-title: "LoRaWAN para leer contadores de agua: por qué encaja tan bien en un territorio disperso"
+title: "LoRaWAN para leer contadores de agua en un territorio con municipios dispersos"
 date: 2027-01-01
 tags: [IoT, LoRaWAN, Agua]
 excerpt: "La telelectura de contadores de agua es uno de esos casos donde la tecnología elegida importa tanto como el proyecto. LoRaWAN encaja casi de manual en municipios dispersos, pero no es magia ni sirve para todo. Lo cuento desde la experiencia."
