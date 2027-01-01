@@ -1,5 +1,5 @@
 ---
-title: "LoRaWAN como tecnologia en territorios con municipios dispersos: CU contadored de agua"
+title: "LoRaWAN como tecnologia en territorios con municipios dispersos: CU contadores de agua - parte I"
 date: 2027-01-01
 tags: [IoT, LoRaWAN, Agua]
 excerpt: "La telelectura de contadores de agua es uno de esos casos donde la tecnología elegida importa tanto como el proyecto. LoRaWAN encaja casi de manual en municipios dispersos, pero no es magia ni sirve para todo. Lo cuento desde la experiencia."
